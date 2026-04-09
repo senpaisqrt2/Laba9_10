@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Конвертер валют</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="card">
+        <h1>Конвертер валют</h1>
+        <p class="subtitle">Актуальные курсы в реальном времени</p>
+
+        <div class="converter">
+            <div class="input-group">
+                <label>У меня есть</label>
+                <div class="currency-row">
+                    <input type="number" id="amount" value="1" min="0" step="0.01">
+                    <select id="from-currency">
+                        <option value="RUB">RUB — Российский рубль</option>
+                        <option value="USD" selected>USD — Доллар США</option>
+                        <option value="EUR">EUR — Евро</option>
+                        <option value="GBP">GBP — Британский фунт</option>
+                        <option value="CNY">CNY — Китайский юань</option>
+                        <option value="JPY">JPY — Японская иена</option>
+                        <option value="CHF">CHF — Швейцарский франк</option>
+                        <option value="CAD">CAD — Канадский доллар</option>
+                        <option value="AUD">AUD — Австралийский доллар</option>
+                        <option value="INR">INR — Индийская рупия</option>
+                        <option value="BRL">BRL — Бразильский реал</option>
+                        <option value="TRY">TRY — Турецкая лира</option>
+                        <option value="KZT">KZT — Казахстанский тенге</option>
+                        <option value="UAH">UAH — Украинская гривна</option>
+                        <option value="BYN">BYN — Белорусский рубль</option>
+                        <option value="AED">AED — Дирхам ОАЭ</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="swap-btn" class="swap-btn">↑↓</button>
+
+            <div class="input-group">
+                <label>Я получу</label>
+                <div class="currency-row">
+                    <input type="number" id="result" readonly>
+                    <select id="to-currency">
+                        <option value="RUB" selected>RUB — Российский рубль</option>
+                        <option value="USD">USD — Доллар США</option>
+                        <option value="EUR">EUR — Евро</option>
+                        <option value="GBP">GBP — Британский фунт</option>
+                        <option value="CNY">CNY — Китайский юань</option>
+                        <option value="JPY">JPY — Японская иена</option>
+                        <option value="CHF">CHF — Швейцарский франк</option>
+                        <option value="CAD">CAD — Канадский доллар</option>
+                        <option value="AUD">AUD — Австралийский доллар</option>
+                        <option value="INR">INR — Индийская рупия</option>
+                        <option value="BRL">BRL — Бразильский реал</option>
+                        <option value="TRY">TRY — Турецкая лира</option>
+                        <option value="KZT">KZT — Казахстанский тенге</option>
+                        <option value="UAH">UAH — Украинская гривна</option>
+                        <option value="BYN">BYN — Белорусский рубль</option>
+                        <option value="AED">AED — Дирхам ОАЭ</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="rate-info" class="rate-info">
+                <span id="rate-text">Загрузка курса...</span>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
